@@ -1,1 +1,2 @@
-Welcome to the Cattail wiki!
+Cattail is a Typescript canvas based game framework that you can use by simply downloading the cattail.min.js file and including it.
+It is also still in development, so don't expect anything too useful just yet.
